@@ -1,0 +1,15 @@
+{
+    "starting_revenue": 165896,
+    "revenue_growth": [
+        0.06,
+        0.05,
+        0.045,
+        0.04,
+        0.035
+    ],
+    "ebit_margin": 0.27,
+    "tax_rate": 0.15,
+    "reinvestment_rate": 0.4,
+    "wacc": 0.09,
+    "terminal_growth": 0.03
+}
